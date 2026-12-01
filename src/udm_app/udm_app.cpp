@@ -359,9 +359,8 @@ void udm_app::handle_generate_auth_data_request(
       // replace SQNhe with SQNms
       for (int i = 0; i < 6; i++)
         sqn[i] = r_sqn[i];  // generate first, increase later
-      sqn_s = conv::uint8_to_hex_string(sqn, 16);
+      sqn_s = conv::uint8_to_hex_string(sqn, 6);
       // Logger::udm_ueau().debug("sqn string = "+sqn_s);
-      sqn_s[12] = '\0';
       output_wrapper::print_buffer("udm_ueau", "SQNms", sqn, 6);
 
       if (r_sqn) {  // free
