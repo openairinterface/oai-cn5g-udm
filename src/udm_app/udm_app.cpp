@@ -1011,7 +1011,7 @@ void udm_app::handle_subscription_creation(
     return;
   }
   Logger::udm_uecm().debug("HTTP response code %d", http_response.status_code);
-  response_data = sdm_subscription_json;  // to be verified
+  response_data = response_data_json;
   code          = http_response.status_code;
 }
 
